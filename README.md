@@ -1,8 +1,8 @@
 # Fix Word
 
-[![License GPL 3](https://img.shields.io/badge/license-GPL_3-green.svg)](http://www.gnu.org/licenses/gpl-3.0.txt)
+[![License GPL 3](https://img.shields.io/badge/license-GPL_3-green.svg)](https://www.gnu.org/licenses/gpl-3.0.txt)
 [![MELPA](https://melpa.org/packages/fix-word-badge.svg)](https://melpa.org/#/fix-word)
-[![CI](https://github.com/mrkkrp/fix-word/actions/workflows/ci.yaml/badge.svg)](https://github.com/mrkkrp/fix-word/actions/workflows/ci.yaml)
+[![MELPA Stable](https://stable.melpa.org/packages/fix-word-badge.svg)](https://stable.melpa.org/#/fix-word)
 
 This is a package that allows us to transform words intelligently. It
 provides the function `fix-word` that lifts functions that do string
