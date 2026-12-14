@@ -92,7 +92,7 @@ transformed.
 
 Use `fix-word' to create new commands like this:
 
-\(defalias 'command-name (fix-word #'upcase)
+\(defalias \\='command-name (fix-word #\\='upcase)
   \"Description of the command.\")
 
 There is also a macro that defines such commands for you:
